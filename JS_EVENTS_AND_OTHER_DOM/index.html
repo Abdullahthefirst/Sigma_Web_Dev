@@ -1,0 +1,72 @@
+<!-- task 1 -->
+<!-- <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="script.js"></script>
+</head>
+
+<body>
+    <button class="b1">button</button>
+    <button class="b2">button</button>
+    <button class="b3">button</button>
+    <button class="b4">button</button>
+</body>
+<script>
+    let x = document.querySelector(".b1");
+    x.addEventListener("click", () => { alert("You Clicked button1"); });
+    let y = document.querySelector(".b2");
+    y.addEventListener("click", () => { alert("You Clicked button1"); });
+    let z = document.querySelector(".b3");
+    z.addEventListener("click", () => { alert("You Clicked button1"); });
+    let z2 = document.querySelector(".b4");
+    z2.addEventListener("click", () => { alert("You Clicked button1"); });
+</script>
+
+</html> 
+
+<!-- task2 -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <body>
+        <a target="_parent" class="b1" href="google.com">google</a>
+        <a target="_parent" class="b2" href="java.com">java</a>
+        <a target="_parent" class="b3" href="firefox.com">firefox</a>
+        <a target="_parent" class="b4" href="alpha.com">alpha</a>
+        <button class="b5">See</button>
+    </body>
+    <script>
+        let ele = document.createElement("ul");
+
+        let x = document.querySelector(".b1");
+        // x.onclick
+        let x_d = x.getAttribute("href");
+        x.addEventListener("click", () => { ele.insertAdjacentElement("beforeend", `<li>${x_d}</li>`); });
+        console.log(ele);
+        // let y = document.querySelector(".b2");
+        // y.addEventListener("click", () => { });
+        // let z = document.querySelector(".b3");
+        // z.addEventListener("click", () => { });
+        // let z2 = document.querySelector(".b4");
+        // z2.addEventListener("click", () => { });
+        // let b = document.querySelector(".b5");
+        console.log(ele);
+
+
+    </script>
+</body>
+
+</html>
