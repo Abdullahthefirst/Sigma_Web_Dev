@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video 83 - Browser Demos (Problems 7, 12, 14)</title>
+    <style>
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            max-width: 720px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+            line-height: 1.6;
+        }
+
+        section {
+            border: 1px solid #d0d7de;
+            border-radius: 8px;
+            padding: 1rem 1.25rem;
+            margin-bottom: 1.5rem;
+        }
+
+        input, textarea, button {
+            font: inherit;
+            padding: 0.45rem 0.7rem;
+            margin: 0.25rem 0;
+        }
+
+        .spacer {
+            height: 900px;
+            background: linear-gradient(#f6f8fa, #eaeef2);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #57606a;
+            margin-bottom: 1rem;
+        }
+
+        pre {
+            background: #f6f8fa;
+            padding: 0.75rem;
+            border-radius: 6px;
+            overflow-x: auto;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Video 83 Browser Demos</h1>
+
+    <section>
+        <h2>7. Local Storage Manager</h2>
+        <input id="noteTitle" type="text" placeholder="Note title">
+        <br>
+        <textarea id="noteBody" rows="3" cols="40" placeholder="Note content"></textarea>
+        <br>
+        <button id="saveNoteBtn">Save Note</button>
+        <button id="loadNoteBtn">Load Note</button>
+        <pre id="noteOutput">(no note loaded)</pre>
+    </section>
+
+    <section>
+        <h2>12. Token Manager</h2>
+        <input id="tokenInput" type="text" placeholder="Auth token" value="demo-jwt-123">
+        <input id="ttlInput" type="number" placeholder="TTL (seconds)" value="10" style="width: 110px;">
+        <br>
+        <button id="setTokenBtn">Set Token</button>
+        <button id="getTokenBtn">Check Token</button>
+        <pre id="tokenOutput">(no token checked)</pre>
+    </section>
+
+    <section>
+        <h2>14. Window Scroller</h2>
+        <div class="spacer">Scroll down to test smoothScrollToTop()</div>
+        <button id="scrollTopBtn">Smooth Scroll to Top</button>
+    </section>
+
+    <script src="./07_local_storage_manager.js"></script>
+    <script src="./12_token_manager.js"></script>
+    <script src="./14_window_scroller.js"></script>
+    <script>
+        const noteOutput = document.getElementById("noteOutput");
+        document.getElementById("saveNoteBtn").addEventListener("click", () => {
+            const note = {
+                title: document.getElementById("noteTitle").value,
+                body: document.getElementById("noteBody").value,
+                updatedAt: new Date().toISOString(),
+            };
+            saveNoteToLocalStorage(note);
+            noteOutput.textContent = "Saved: " + JSON.stringify(note, null, 2);
+        });
+        document.getElementById("loadNoteBtn").addEventListener("click", () => {
+            const loaded = getNoteFromLocalStorage();
+            noteOutput.textContent = loaded
+                ? JSON.stringify(loaded, null, 2)
+                : "(no note saved)";
+        });
+
+        const tokenOutput = document.getElementById("tokenOutput");
+        document.getElementById("setTokenBtn").addEventListener("click", () => {
+            const token = document.getElementById("tokenInput").value;
+            const ttl = Number(document.getElementById("ttlInput").value) || 60;
+            setAuthToken(token, ttl);
+            tokenOutput.textContent = `Token set (expires in ${ttl}s).`;
+        });
+        document.getElementById("getTokenBtn").addEventListener("click", () => {
+            const token = getAuthToken();
+            tokenOutput.textContent = token
+                ? `Valid token: ${token}`
+                : "Token missing or expired.";
+        });
+
+        document.getElementById("scrollTopBtn").addEventListener("click", () => {
+            smoothScrollToTop();
+        });
+    </script>
+</body>
+
+</html>
