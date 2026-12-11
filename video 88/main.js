@@ -52,3 +52,7 @@ app.get('/blog/:slug', (req, res) => {
     // logic to fetch {slug} from the db
     res.send(`Hello ${req.params.slug}`);
 })
+app.get('/blog/:slug/:second', (req, res) => {
+    // logic to fetch {slug} from the db
+    res.send(`Hello ${req.params.slug} and ${req.params.second}`);
+})
