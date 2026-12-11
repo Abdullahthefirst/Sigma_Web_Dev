@@ -18,6 +18,8 @@
 import express from "express"
 const app = express()
 const port = 3000
+app.use(express.static('public'))
+// the above one serves static files all inside the public folder
 
 app.get('/', (req, res) => {
     res.send('Hello World!')
@@ -48,11 +50,17 @@ app.get('/blog', (req, res) => {
 // the new one for the /blog/...
 // the slug helps you obtain the parameters
 // slug is a parameter
-app.get('/blog/:slug', (req, res) => {
-    // logic to fetch {slug} from the db
-    res.send(`Hello ${req.params.slug}`);
-})
-app.get('/blog/:slug/:second', (req, res) => {
-    // logic to fetch {slug} from the db
-    res.send(`Hello ${req.params.slug} and ${req.params.second}`);
-})
+// app.get('/blog/:slug', (req, res) => {
+//     // logic to fetch {slug} from the db
+//     res.send(`Hello ${req.params.slug}`);
+// })
+// app.get('/blog/:slug/:second', (req, res) => {
+//     // logic to fetch {slug} from the db
+//     res.send(`Hello ${req.params.slug} and ${req.params.second}`);
+//     // console.log(req.params)
+//     console.log(req.query)
+// })
+//  req.params gives the parameters object
+// req.query gives the query object
+
+// serving static files
