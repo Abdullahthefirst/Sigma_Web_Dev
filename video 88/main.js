@@ -37,10 +37,18 @@ app.get('/contact', (req, res) => {
 app.get('/blog', (req, res) => {
     res.send('Hello blog!')
 })
-app.get('/blog/intro-to-js', (req, res) => {
-    res.send('Hello intor to blog of js!')
-})
-app.get('/blog/python', (req, res) => {
-    res.send('Hello intor to blog of js!')
-})
+// app.get('/blog/intro-to-js', (req, res) => {
+//     res.send('Hello intor to blog of js!')
+// })
+// app.get('/blog/python', (req, res) => {
+//     res.send('Hello intor to blog of js!')
+// })
 //making such many endpoints would make the project very large and with many endpoints 
+
+// the new one for the /blog/...
+// the slug helps you obtain the parameters
+// slug is a parameter
+app.get('/blog/:slug', (req, res) => {
+    // logic to fetch {slug} from the db
+    res.send(`Hello ${req.params.slug}`);
+})
