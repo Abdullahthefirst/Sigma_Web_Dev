@@ -37,3 +37,10 @@ app.get('/contact', (req, res) => {
 app.get('/blog', (req, res) => {
     res.send('Hello blog!')
 })
+app.get('/blog/intro-to-js', (req, res) => {
+    res.send('Hello intor to blog of js!')
+})
+app.get('/blog/python', (req, res) => {
+    res.send('Hello intor to blog of js!')
+})
+//making such many endpoints would make the project very large and with many endpoints 
