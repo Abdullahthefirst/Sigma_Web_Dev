@@ -14,3 +14,26 @@
 // });
 //nodemon main.js this auto reloads server to maintain changes across files
 //express has more capabilities than node:http
+//app.get, app.post, or applput, or app.delete(path, handler)
+import express from "express"
+const app = express()
+const port = 3000
+
+app.get('/', (req, res) => {
+    res.send('Hello World!')
+})
+
+app.listen(port, () => {
+    console.log(`Example app listening on port ${port}`)
+})
+//request parameters and queries
+app.get('/about', (req, res) => {
+    res.send('Hello about!')
+})
+
+app.get('/contact', (req, res) => {
+    res.send('Hello contact!')
+})
+app.get('/blog', (req, res) => {
+    res.send('Hello blog!')
+})
