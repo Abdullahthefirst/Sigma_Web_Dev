@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "JSX Syntax.md",
+                "file": "Install Tailwind in React Project.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "JSX Syntax"
+              "title": "Install Tailwind in React Project"
             }
           }
         ]
@@ -192,6 +192,7 @@
   "active": "b5968d29bc40dc8a",
   "lastOpenFiles": [
     "JSX Syntax.md",
+    "Install Tailwind in React Project.md",
     "React Project Structure.md",
     "Node Project Setup.md",
     "Questions.md",
