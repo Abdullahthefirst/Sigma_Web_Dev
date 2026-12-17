@@ -1,0 +1,7 @@
+- src contains assests, components, pages, hooks, services, utils, main.jsx, app.jsx
+- the reusable components are defined under components, and the same goes for other folders here
+- services contains API calls, utils contaijns helper function, pages contains screen-level components
+- button, card, navbar -> Components
+- home.jsx, about.jsx, profile.jsx -> Pages
+- header.jsx -> components
+-  the src may contain features folder, with sub folders of feature category containing the items
