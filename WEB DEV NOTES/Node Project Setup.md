@@ -6,4 +6,8 @@
 - .jsx means javascript XML
 - static files are placed in `public` folder
 - `src` folder contains major code portion
-- 
+- `eslint.config.js` ensures the coding practices used in project, and raises issue if not followed
+- In rect files main.jsx, app.jsx, and other included poriton, there is no need to refresh after changing code
+- `assests` folder contains images or material used in frontend
+- `package.json` is like identity card for project, explaining all its information
+- `vite.config.js` contains the configuration required for the project
