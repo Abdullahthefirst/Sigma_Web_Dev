@@ -1,0 +1,9 @@
+- run command `npm create vite@latest`
+- create project on framework `React` , variant `JavaScript`, and linter `ESLint`
+- `npm install` installs the required node_modules folder
+- `npm run dev` runs the react project at the specified port
+- ==vite== is a tool used to quickly create project
+- .jsx means javascript XML
+- static files are placed in `public` folder
+- `src` folder contains major code portion
+- 

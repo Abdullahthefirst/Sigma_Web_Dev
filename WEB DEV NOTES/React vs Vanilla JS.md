@@ -1,0 +1,7 @@
+- A website in plain JS without any library is called as built in Vanilla JS.
+- Vanilla JS manipulates HTML, CSS manually
+- Complex projects are difficult to maintain by Vanilla JS.
+- In React, reuseability is much higher than Vanilla JS
+- React has virtual DOM, which asks about what to update, rather than how to update in Vanilla JS.
+- React is not a programming language, it is dependent on JS
+- Anything can be built with Vanilla JS, but maintainability issues occur.
