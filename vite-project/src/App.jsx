@@ -6,7 +6,7 @@ import './App.css'
 import Header from "./components/Header.jsx"
 import Navbar from './components/Navbar.jsx'
 import Footer from './components/Footer.jsx'
-
+import Student from './components/Students.jsx'
 
 
 // function App() {
@@ -24,20 +24,23 @@ import Footer from './components/Footer.jsx'
 
 function App() {
   const fruits = ["apple", "mango", "banana"];
-  return (
-    <div className="min-h-screen flex flex-col bg-gray-100">
-      <Header />
-      <Navbar />
-      <main className="flex-1 p-6">
-        <ul className="list-disc list-inside space-y-2 text-lg text-gray-800">
-          {fruits.map((fruit, index) => (
-            <li key={index} className="capitalize">{fruit}</li>
-          ))}
-        </ul>
-      </main>
-      <Footer />
-    </div>
-  );
+  // return (
+  //   <div className="min-h-screen flex flex-col bg-gray-100">
+  //     <Header />
+  //     <Navbar />
+  //     <main className="flex-1 p-6">
+  //       <ul className="list-disc list-inside space-y-2 text-lg text-gray-800">
+  //         {fruits.map((fruit, index) => (
+  //           <li key={index} className="capitalize">{fruit}</li>
+  //         ))}
+  //       </ul>
+  //     </main>
+  //     <Footer />
+  //   </div>
+  // );
+
+  return <Student stupid="Ali" />;
+
 }
 
 
