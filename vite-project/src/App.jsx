@@ -7,7 +7,8 @@ import Header from "./components/Header.jsx"
 import Navbar from './components/Navbar.jsx'
 import Footer from './components/Footer.jsx'
 import Student from './components/Students.jsx'
-
+import Card from './components/Card.jsx'
+import Parent from './components/Parent.jsx'
 
 // function App() {
 //   return (
@@ -39,8 +40,12 @@ function App() {
   //   </div>
   // );
 
-  return <Student stupid="Ali" />;
+  // return <Student stupid="Ali" />;
+  // return <Card>
+  //   <h2 className='card'>Hello from main file</h2>
+  // </Card>;
 
+  return <Parent name='Abdullah' />;
 }
 
 

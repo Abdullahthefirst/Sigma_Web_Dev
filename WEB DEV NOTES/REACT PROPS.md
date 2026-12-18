@@ -22,4 +22,17 @@
 - if we want to change data, we have to use states.
 ---
 Part 2:
-- 
+- By default, react automatically provides a special prop called **children**. 
+- children contains all the values we can pass
+- In react, parent is the outer component that renders another component and passes dat to it, while child component is nested component that receives and uses data via props.
+- The children prop can be given value by placing content between component's opening and closing tags 
+  ```jsx
+  <Card>
+	  <h2>Hello from the main file<h2/>
+<Card/>
+  ```
+  - the `children` parameter name in component call is reserved, and in `func({key2, children})`, it knows that children refers to content in component call body
+  - `Prop Drilling`, passing the same prop through multiple components just to reach a deeply nested component
+  - A child component can call another grandChild component.
+  - we can fix prop drilling by context api and redux
+  - destructuring props means argument of function as {key1, key2, key3}.
