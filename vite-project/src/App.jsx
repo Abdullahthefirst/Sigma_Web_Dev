@@ -3,6 +3,9 @@ import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import './App.css'
+import Header from "./components/Header.jsx"
+import Navbar from './components/Navbar.jsx'
+import Footer from './components/Footer.jsx'
 
 
 
@@ -22,13 +25,18 @@ import './App.css'
 function App() {
   const fruits = ["apple", "mango", "banana"];
   return (
-    <>
-      <ul>
-        {fruits.map((fruit, index) => (
-          <li key={index}>{fruit}</li>
-        ))}
-      </ul>
-    </>
+    <div className="min-h-screen flex flex-col bg-gray-100">
+      <Header />
+      <Navbar />
+      <main className="flex-1 p-6">
+        <ul className="list-disc list-inside space-y-2 text-lg text-gray-800">
+          {fruits.map((fruit, index) => (
+            <li key={index} className="capitalize">{fruit}</li>
+          ))}
+        </ul>
+      </main>
+      <Footer />
+    </div>
   );
 }
 

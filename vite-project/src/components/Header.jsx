@@ -1,3 +1,8 @@
 function Header() {
-    return <h2>Welcome</h2>
+    return (
+        <header className="bg-blue-600 text-white py-4 px-6">
+            <h2 className="text-2xl font-bold">Welcome</h2>
+        </header>
+    );
 }
+export default Header;
