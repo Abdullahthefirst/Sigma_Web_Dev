@@ -1,13 +1,13 @@
-- run command `npm create vite@latest`
-- create project on framework `React` , variant `JavaScript`, and linter `ESLint`
-- `npm install` installs the required node_modules folder
-- `npm run dev` runs the react project at the specified port
-- ==vite== is a tool used to quickly create project
-- .jsx means javascript XML
-- static files are placed in `public` folder
-- `src` folder contains major code portion
-- `eslint.config.js` ensures the coding practices used in project, and raises issue if not followed
-- In rect files main.jsx, app.jsx, and other included poriton, there is no need to refresh after changing code
-- `assests` folder contains images or material used in frontend
-- `package.json` is like identity card for project, explaining all its information
-- `vite.config.js` contains the configuration required for the project
+- Run `npm create vite@latest` to scaffold a project.
+- Choose framework `React`, variant `JavaScript`, and linter `ESLint`.
+- `npm install` installs the dependencies into the `node_modules` folder.
+- `npm run dev` starts the React development server at the specified local port.
+- ==Vite== is a build tool used to quickly create and serve modern web projects.
+- `.jsx` stands for **JavaScript XML**.
+- Static files (served directly as-is) are placed in the `public` folder.
+- The `src` folder contains the main application code.
+- `eslint.config.js` enforces coding rules and reports issues if they are not followed.
+- In React files (`main.jsx`, `App.jsx`, and other components), Vite's Fast Refresh updates the UI automatically without needing a manual page refresh.
+- `src/assets` folder contains images, icons, and other media used in the frontend.
+- `package.json` acts like an identity card for the project, listing its metadata, scripts, and dependencies.
+- `vite.config.js` contains the Vite configuration and plugins required for the project.

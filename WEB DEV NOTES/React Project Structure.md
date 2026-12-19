@@ -1,7 +1,6 @@
-- src contains assests, components, pages, hooks, services, utils, main.jsx, app.jsx
-- the reusable components are defined under components, and the same goes for other folders here
-- services contains API calls, utils contaijns helper function, pages contains screen-level components
-- button, card, navbar -> Components
-- home.jsx, about.jsx, profile.jsx -> Pages
-- header.jsx -> components
--  the src may contain features folder, with sub folders of feature category containing the items
+- `src` contains `assets`, `components`, `pages`, `hooks`, `services`, `utils`, `main.jsx`, and `App.jsx`.
+- Reusable UI building blocks are placed inside `components/`, and the same organizational pattern applies to the other folders.
+- `services/` contains API calls, `utils/` contains helper functions, and `pages/` contains screen-level components.
+- Examples of **Components**: `Button.jsx`, `Card.jsx`, `Navbar.jsx`, `Header.jsx`.
+- Examples of **Pages**: `Home.jsx`, `About.jsx`, `Profile.jsx`.
+- Larger projects may also include a `features/` folder, with subfolders grouped by feature category.

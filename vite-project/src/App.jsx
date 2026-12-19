@@ -10,6 +10,8 @@ import Student from './components/Students.jsx'
 import Card from './components/Card.jsx'
 import Parent from './components/Parent.jsx'
 import Counter from './components/Counter.jsx'
+import ObjectState from './components/ObjectState.jsx'
+import NestedObjectState from './components/NestedObjectState.jsx'
 
 // function App() {
 //   return (
@@ -47,7 +49,13 @@ function App() {
   // </Card>;
 
   // return <Parent name='Abdullah' />;
-  return <Counter />;
+  // return <Counter />;
+  return (
+    <div className="p-6 space-y-4">
+      <ObjectState />
+      <NestedObjectState />
+    </div>
+  );
 }
 
 

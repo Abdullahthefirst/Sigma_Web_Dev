@@ -1,19 +1,20 @@
-- React devs prefer tailwind
-- install tailwind by `npm install tailwindcss @tailwindcss/vite`
-- all packages of react are to be adde to vite.config.js
-  ```jsx
+- Install Tailwind CSS v4 with Vite:
+  ```bash
+  npm install tailwindcss @tailwindcss/vite
+  ```
+- Add the Tailwind Vite plugin to `vite.config.js`:
+  ```js
   import tailwindcss from "@tailwindcss/vite";
+
   // add tailwindcss() in plugins array
   plugins: [
-	  react(),
-	  tailwindcss()
+    react(),
+    tailwindcss()
   ]
   ```
-
-- in `index.css`, remove all and add 
+- In `src/index.css`, replace existing styles with:
   ```css
   @import "tailwindcss";
-
   ```
-  - The App may be required to change if not written in tailwind css, and `className` attribute is used for tailwind css
-  - whenever you change vite.config, you have to rerun the local server
+- Use the `className` attribute in JSX to apply Tailwind utility classes.
+- Whenever you change `vite.config.js`, restart the dev server if needed for changes to take effect.
