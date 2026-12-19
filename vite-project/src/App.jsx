@@ -10,6 +10,7 @@ import Student from './components/Students.jsx'
 import Card from './components/Card.jsx'
 import Parent from './components/Parent.jsx'
 import Counter from './components/Counter.jsx'
+import CounterDisplay from './components/CounterDisplay.jsx'
 import ObjectState from './components/ObjectState.jsx'
 import NestedObjectState from './components/NestedObjectState.jsx'
 
@@ -27,6 +28,7 @@ import NestedObjectState from './components/NestedObjectState.jsx'
 // /************** Example **************/
 
 function App() {
+  const [count, setCount] = useState(0);
   const fruits = ["apple", "mango", "banana"];
   // return (
   //   <div className="min-h-screen flex flex-col bg-gray-100">
@@ -50,10 +52,16 @@ function App() {
 
   // return <Parent name='Abdullah' />;
   // return <Counter />;
+  // return (
+  //   <div className="p-6 space-y-4">
+  //     <ObjectState />
+  //     <NestedObjectState />
+  //   </div>
+  // );
   return (
     <div className="p-6 space-y-4">
-      <ObjectState />
-      <NestedObjectState />
+      <CounterDisplay count={count} />
+      <Counter count={count} setCount={setCount} />
     </div>
   );
 }

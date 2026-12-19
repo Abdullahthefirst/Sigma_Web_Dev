@@ -1,15 +1,25 @@
-import { useState } from "react";
-
-function Counter() {
-  const [count, setCount] = useState(0);
-
+function Counter({ count, setCount }) {
   return (
-    <>
-      <h2>{count}</h2>
-      <button onClick={() => setCount(count + 1)}>+</button>
-      <button onClick={() => setCount(count - 1)}>-</button>
-      <button onClick={() => setCount(0)}>Reset</button>
-    </>
+    <div className="flex gap-2">
+      <button
+        onClick={() => setCount(count + 1)}
+        className="px-4 py-2 bg-blue-600 text-white rounded"
+      >
+        +
+      </button>
+      <button
+        onClick={() => setCount(count - 1)}
+        className="px-4 py-2 bg-red-600 text-white rounded"
+      >
+        -
+      </button>
+      <button
+        onClick={() => setCount(0)}
+        className="px-4 py-2 bg-gray-600 text-white rounded"
+      >
+        Reset
+      </button>
+    </div>
   );
 }
 

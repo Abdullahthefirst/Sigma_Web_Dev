@@ -1,0 +1,5 @@
+- **Props flow one way:** parent → child. Siblings can't pass props directly to each other.
+- **When to lift state:** If two sibling components depend on the same state (e.g., `Counter` and `CounterDisplay`), move the `useState` into their nearest common parent.
+- **Sharing via props:** Pass the state value as a prop to the component that reads it, and pass the `setState` function (or a handler) as a prop to the component that updates it. Both reference the same parent state.
+- **Functional updates:** `setCount(prev => prev + 1)` passes the current queued value as `prev`.
+- **Re-rendering:** Updating the parent's state triggers a re-render of the parent and its affected children, so every component using that state shows the updated value.
