@@ -9,6 +9,7 @@ import Footer from './components/Footer.jsx'
 import Student from './components/Students.jsx'
 import Card from './components/Card.jsx'
 import Parent from './components/Parent.jsx'
+import Counter from './components/Counter.jsx'
 
 // function App() {
 //   return (
@@ -45,7 +46,8 @@ function App() {
   //   <h2 className='card'>Hello from main file</h2>
   // </Card>;
 
-  return <Parent name='Abdullah' />;
+  // return <Parent name='Abdullah' />;
+  return <Counter />;
 }
 
 
