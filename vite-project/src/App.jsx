@@ -13,6 +13,7 @@ import Counter from './components/Counter.jsx'
 import CounterDisplay from './components/CounterDisplay.jsx'
 import ObjectState from './components/ObjectState.jsx'
 import NestedObjectState from './components/NestedObjectState.jsx'
+import Form from './components/Form.jsx'
 
 // function App() {
 //   return (
@@ -58,12 +59,13 @@ function App() {
   //     <NestedObjectState />
   //   </div>
   // );
-  return (
-    <div className="p-6 space-y-4">
-      <CounterDisplay count={count} />
-      <Counter count={count} setCount={setCount} />
-    </div>
-  );
+  // return (
+  //   <div className="p-6 space-y-4">
+  //     <CounterDisplay count={count} />
+  //     <Counter count={count} setCount={setCount} />
+  //   </div>
+  // );
+  return <Form />;
 }
 
 

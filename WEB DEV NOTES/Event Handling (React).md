@@ -12,7 +12,7 @@
     
 - **Why no `onClick={func()}`:** Calling it inside JSX runs it immediately during render/page load (and passes its return value to `onClick`).
     
-- **Defining handlers:** Can be named functions, inline arrow functions, or component methods.
+- **Defining handlers:** Can be named function reference,  arrow functions, or component methods.
     
     ```
     <button onClick={() => console.log("clicked")}>Click</button>
