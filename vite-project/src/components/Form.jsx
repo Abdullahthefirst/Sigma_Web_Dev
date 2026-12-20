@@ -1,14 +1,24 @@
 import { useState } from "react";
 
 export default function Form() {
-  const [name, setName] = useState("");
-  const [role, setRole] = useState("student");
-  const [agree, setAgree] = useState(false);
+  const [form, setForm] = useState({
+    name: "",
+    role: "student",
+    agree: false,
+  });
   const [submitted, setSubmitted] = useState(null);
+
+  const handleChange = (e) => {
+    const { name, value, type, checked } = e.target;
+    setForm({
+      ...form,
+      [name]: type === "checkbox" ? checked : value,
+    });
+  };
 
   function handleSubmit(e) {
     e.preventDefault();
-    setSubmitted({ name, role, agree });
+    setSubmitted(form);
   }
 
   return (
@@ -22,8 +32,9 @@ export default function Form() {
           </label>
           <input
             type="text"
-            value={name}
-            onChange={(e) => setName(e.target.value)}
+            name="name"
+            value={form.name}
+            onChange={handleChange}
             placeholder="Enter your name"
             className="w-full border rounded px-3 py-2"
           />
@@ -34,8 +45,9 @@ export default function Form() {
             Role
           </label>
           <select
-            value={role}
-            onChange={(e) => setRole(e.target.value)}
+            name="role"
+            value={form.role}
+            onChange={handleChange}
             className="w-full border rounded px-3 py-2"
           >
             <option value="student">Student</option>
@@ -47,8 +59,9 @@ export default function Form() {
         <label className="flex items-center gap-2 text-sm text-gray-700">
           <input
             type="checkbox"
-            checked={agree}
-            onChange={(e) => setAgree(e.target.checked)}
+            name="agree"
+            checked={form.agree}
+            onChange={handleChange}
           />
           I agree to the terms
         </label>

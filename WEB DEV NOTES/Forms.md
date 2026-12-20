@@ -23,17 +23,23 @@ function handleSubmit(e) {
 ```
 ---
 ## Part 2:
-- conditional HTML showing is done by 
-  `{submitted && (HTML)}`
-- store all form data in object state, create a basic handler function 
+- **Conditional rendering** of JSX is done using logical AND:
   ```jsx
-  const handleChange = (e) =>{
-	  const {name, target} = e.target;
-	  setForm({
-		  ...Form,
-		  [name]:value //brackets around name tell JSX to make the value inside name as the key
-	  });
-  }
+  {submitted && (
+    <div>...</div>
+  )}
   ```
-- now input tag has to be given a name attribute
-- 
+- Store all form fields in a single **object state** and use one shared `handleChange` handler:
+  ```jsx
+  const [form, setForm] = useState({ name: "", role: "student", agree: false });
+
+  const handleChange = (e) => {
+    const { name, value, type, checked } = e.target;
+    setForm({
+      ...form,
+      // Brackets [name] are JS computed property syntax: uses the string inside `name` as the key
+      [name]: type === "checkbox" ? checked : value,
+    });
+  };
+  ```
+- Every `<input>` / `<select>` must have a `name` attribute matching its key in the `form` state object (e.g., `name="name"`, `name="role"`, `name="agree"`).
