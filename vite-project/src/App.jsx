@@ -14,6 +14,7 @@ import CounterDisplay from './components/CounterDisplay.jsx'
 import ObjectState from './components/ObjectState.jsx'
 import NestedObjectState from './components/NestedObjectState.jsx'
 import Form from './components/Form.jsx'
+import DataFetcher from './components/DataFetcher.jsx'
 
 // function App() {
 //   return (
@@ -65,7 +66,8 @@ function App() {
   //     <Counter count={count} setCount={setCount} />
   //   </div>
   // );
-  return <Form />;
+  // return <Form />;
+  return <DataFetcher />;
 }
 
 
