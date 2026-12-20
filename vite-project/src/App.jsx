@@ -15,6 +15,8 @@ import ObjectState from './components/ObjectState.jsx'
 import NestedObjectState from './components/NestedObjectState.jsx'
 import Form from './components/Form.jsx'
 import DataFetcher from './components/DataFetcher.jsx'
+import TitleCounter from './components/TitleCounter.jsx'
+import UsersList from './components/UsersList.jsx'
 
 // function App() {
 //   return (
@@ -67,7 +69,13 @@ function App() {
   //   </div>
   // );
   // return <Form />;
-  return <DataFetcher />;
+  // return <DataFetcher />;
+  return (
+    <div className="p-6 space-y-4 max-w-md mx-auto">
+      <TitleCounter />
+      <UsersList />
+    </div>
+  );
 }
 
 

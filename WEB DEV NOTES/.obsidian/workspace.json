@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Handling UI States.md",
+                "file": "useEffect.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Handling UI States"
+              "title": "useEffect"
             }
           }
         ],
@@ -207,8 +207,10 @@
   },
   "active": "1ce23362e9ad161e",
   "lastOpenFiles": [
-    "Forms.md",
+    "useEffect.md",
+    "useEffect.md",
     "Handling UI States.md",
+    "Forms.md",
     "Lifting State Up (React).md",
     "Event Handling (React).md",
     "State with Objects.md",
