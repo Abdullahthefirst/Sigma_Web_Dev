@@ -18,7 +18,7 @@
 
 ### Dependency Array & Cleanup
 - **Empty array `[]`:** Runs the effect **once** when the component mounts.
-- **With dependencies `[a, b]`:** Re-runs the effect whenever any listed state/prop changes.
+- **With dependencies `[a, b]`:** Re-runs the effewct whenever any listed state/prop changes.
 - **No dependency array:** Runs after **every** render (which causes an **infinite loop** if the effect updates state inside it).
 - **Unmounting:** Happens when a parent stops rendering a child component (e.g., due to conditional rendering).
 - **Cleanup function:** If `useEffect` starts an interval (`setInterval`), WebSocket, or event listener, return a cleanup function (e.g., `clearInterval`, `removeEventListener`) so it doesn't keep running in memory after the component unmounts (memory leak).

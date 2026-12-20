@@ -17,6 +17,7 @@ import Form from './components/Form.jsx'
 import DataFetcher from './components/DataFetcher.jsx'
 import TitleCounter from './components/TitleCounter.jsx'
 import UsersList from './components/UsersList.jsx'
+import ResizeExample from './components/ResizeExample.jsx'
 
 // function App() {
 //   return (
@@ -70,12 +71,13 @@ function App() {
   // );
   // return <Form />;
   // return <DataFetcher />;
-  return (
-    <div className="p-6 space-y-4 max-w-md mx-auto">
-      <TitleCounter />
-      <UsersList />
-    </div>
-  );
+  // return (
+  //   <div className="p-6 space-y-4 max-w-md mx-auto">
+  //     <TitleCounter />
+  //     <UsersList />
+  //   </div>
+  // );
+  return <ResizeExample />;
 }
 
 
