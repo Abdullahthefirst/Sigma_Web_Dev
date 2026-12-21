@@ -1,2 +1,0 @@
-- A **CRUD API** is an interface that allows applications to perform the four basic data operations—**Create, Read, Update, and Delete**—whereas a **REST API** is a broader architectural style for designing networked APIs that commonly uses HTTP methods to implement those CRUD operations
-- 

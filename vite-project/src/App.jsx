@@ -18,6 +18,7 @@ import DataFetcher from './components/DataFetcher.jsx'
 import TitleCounter from './components/TitleCounter.jsx'
 import UsersList from './components/UsersList.jsx'
 import ResizeExample from './components/ResizeExample.jsx'
+import AxiosUsers from './components/AxiosUsers.jsx'
 
 // function App() {
 //   return (
@@ -77,7 +78,8 @@ function App() {
   //     <UsersList />
   //   </div>
   // );
-  return <ResizeExample />;
+  // return <ResizeExample />;
+  return <AxiosUsers />;
 }
 
 
