@@ -18,6 +18,10 @@ import DataFetcher from './components/DataFetcher.jsx'
 import TitleCounter from './components/TitleCounter.jsx'
 import UsersList from './components/UsersList.jsx'
 import ResizeExample from './components/ResizeExample.jsx'
+import { Routes, Route, Link } from 'react-router-dom'
+import Home from './pages/Home.jsx'
+import About from './pages/About.jsx'
+import Contact from './pages/Contact.jsx'
 import AxiosUsers from './components/AxiosUsers.jsx'
 
 // function App() {
@@ -79,7 +83,24 @@ function App() {
   //   </div>
   // );
   // return <ResizeExample />;
-  return <AxiosUsers />;
+  // return <AxiosUsers />;
+  return (
+    <div className="min-h-screen bg-gray-100">
+      <nav className="bg-blue-600 text-white p-4 flex gap-4">
+        <Link to="/" className="hover:underline">Home</Link>
+        <Link to="/about" className="hover:underline">About</Link>
+        <Link to="/contact" className="hover:underline">Contact</Link>
+      </nav>
+
+      <div className="p-6">
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/about" element={<About />} />
+          <Route path="/contact" element={<Contact />} />
+        </Routes>
+      </div>
+    </div>
+  );
 }
 
 
