@@ -26,6 +26,9 @@ import Login from './pages/Login.jsx'
 import Dashboard from './pages/Dashboard.jsx'
 import Users from './pages/Users.jsx'
 import Settings from './pages/Settings.jsx'
+import UserDetail from './pages/UserDetail.jsx'
+import Products from './pages/Products.jsx'
+import NotFound from './pages/NotFound.jsx'
 import AxiosUsers from './components/AxiosUsers.jsx'
 
 // function App() {
@@ -98,10 +101,14 @@ function App() {
           <Route path="/about" element={<About />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/login" element={<Login />} />
+          <Route path="/users" element={<Users />} />
+          <Route path="/users/:id" element={<UserDetail />} />
+          <Route path="/products" element={<Products />} />
           <Route path="/dashboard" element={<Dashboard />}>
             <Route path="users" element={<Users />} />
             <Route path="settings" element={<Settings />} />
           </Route>
+          <Route path="*" element={<NotFound />} />
         </Routes>
       </div>
     </div>

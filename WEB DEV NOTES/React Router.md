@@ -1,3 +1,4 @@
+# Part 1:
 - **Why:** React is a Single Page Application (SPA). Routing lets you switch "pages" and update the URL instantly via JavaScript—without reloading the whole HTML page from the server.
 - **Install:** `npm i react-router-dom`
 - **Setup (`main.jsx`):**
@@ -35,7 +36,7 @@
   - Include a `<Route path="/" ... />` for the home page.
 
 ---
-
+# Part 2: 
 ### `Link` vs `NavLink`
 - **`<Link>`:** Navigates to a path without reloading the page (replaces `<a>`).
 - **`<NavLink>`:** Works like `<Link>`, but also knows whether its route is currently active.
@@ -105,3 +106,24 @@
   }
   ```
 - In the parent containing the multiple navlinks, the self closing `<Outlet/>` tag where placed, does the rendering of child routes as specified in the parent App.jsx nested routes
+- nested routes are typically for managing the server different responses
+---
+# Part 3:
+### Dynamic Routes & `useParams`
+- There is always one page and component template, and we render data based on that.
+- The path `/users/:id` tells React Router that this portion is different from `/users` and accepts a dynamic `id`.
+- In the `<Link>` tag, the `to` prop is passed as ``to={`/users/${user.id}`}``.
+- Inside the component, use `import { useParams } from "react-router-dom";`—the `useParams()` function call returns an object containing the dynamic parameters passed in the URL.
+- You don't have to pass entire data into the URL with `useParams`; you can pass only the necessary key, and then the component retrieves the matching item from the database.
+- Arrays have a `.find()` method that takes a boolean-returning function.
+- The component should also handle the case where an item is not found in the database.
+- The `path="*"` route handles all paths that do not match any specific route.
+
+### Query Parameters & `useSearchParams`
+- In a URL, `?` means optional query parameters follow after it.
+- Calling `useSearchParams()` returns an array containing the `searchParams` state and the `setSearchParams` setter function.
+- `const searchText = searchParams.get("q") || "";` gets the optional query parameter named `q`.
+- `const category = searchParams.get("category") || "all";` gets the optional query parameter named `category`.
+- You have to run a `.filter()` function on the array of items based on the query for searching.
+- Writing a variable `var` inside an object literal (shorthand property) puts the value of `var` under the key `var`.
+- The `setSearchParams` setter is used in `<input>` tags for filtering via `onChange`.

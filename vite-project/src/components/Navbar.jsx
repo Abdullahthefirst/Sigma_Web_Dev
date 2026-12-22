@@ -17,6 +17,12 @@ export default function Navbar() {
       <NavLink to="/contact" className={linkStyle}>
         Contact
       </NavLink>
+      <NavLink to="/users" className={linkStyle}>
+        Users
+      </NavLink>
+      <NavLink to="/products" className={linkStyle}>
+        Products
+      </NavLink>
       <NavLink to="/dashboard" className={linkStyle}>
         Dashboard
       </NavLink>
