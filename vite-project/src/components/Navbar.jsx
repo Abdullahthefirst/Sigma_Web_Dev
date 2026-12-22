@@ -1,11 +1,28 @@
-function Navbar() {
+import { NavLink } from "react-router-dom";
+
+export default function Navbar() {
+  const linkStyle = ({ isActive }) =>
+    `px-4 py-2 rounded ${
+      isActive ? "bg-blue-600 text-white" : "text-gray-700 hover:bg-gray-200"
+    }`;
+
   return (
-    <nav className="bg-gray-800 text-white px-6 py-3 flex gap-6">
-      <a href="#" className="hover:text-blue-400">Home</a>
-      <a href="#" className="hover:text-blue-400">About</a>
-      <a href="#" className="hover:text-blue-400">Contact</a>
+    <nav className="flex gap-3 p-4 bg-white border-b shadow-sm">
+      <NavLink to="/" className={linkStyle}>
+        Home
+      </NavLink>
+      <NavLink to="/about" className={linkStyle}>
+        About
+      </NavLink>
+      <NavLink to="/contact" className={linkStyle}>
+        Contact
+      </NavLink>
+      <NavLink to="/dashboard" className={linkStyle}>
+        Dashboard
+      </NavLink>
+      <NavLink to="/login" className={linkStyle}>
+        Login
+      </NavLink>
     </nav>
   );
 }
-
-export default Navbar;
